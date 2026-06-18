@@ -1,0 +1,21 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build outputs
+x64/
+Win32/
+Debug/
+Release/
+
+# Compiled binaries
+*.exe
+*.pdb
+*.dll
+*.obj
+*.ilk
+
+# SFML DLLs in project root (they belong in x64/)
+sfml-*.dll
+openal32.dll
